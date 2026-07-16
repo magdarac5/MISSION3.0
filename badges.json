@@ -1,0 +1,218 @@
+[
+  {
+    "category": "RELACJE",
+    "color": "#d75b4f",
+    "items": [
+      {
+        "title": "Ramię w ramię",
+        "image": "images/placeholder.svg",
+        "lead": "Nie każdą drogę trzeba przejść samemu.",
+        "text": "Najważniejszą udało się jednak przejść ramię w ramię. Od studenckich czasów, przez pierwsze wspólne decyzje, aż po budowę domu. Nie dlatego, że było łatwiej. Dlatego, że razem wszystko miało większy sens."
+      },
+      {
+        "title": "Jedno ważne pytanie",
+        "image": "images/placeholder.svg",
+        "lead": "Na szczęście odpowiedź brzmiała: „Tak.”",
+        "text": "Od tej chwili każda kolejna decyzja prowadziła już do wspólnej przyszłości."
+      },
+      {
+        "title": "Na dobre i na złe",
+        "image": "images/placeholder.svg",
+        "lead": "Miłość to codzienny wybór.",
+        "text": "Nie chodzi o jeden wyjątkowy dzień. Chodzi o wszystkie kolejne, w których każdego dnia wybiera się tę samą osobę."
+      },
+      {
+        "title": "Psi tata",
+        "image": "images/placeholder.svg",
+        "lead": "Nie każdy merda ogonem na czyjś widok.",
+        "text": "Ale jest ktoś, kto robi to każdego dnia. Takie zaufanie nie pojawia się przypadkiem – zdobywa się je troską, cierpliwością i wspólnie spędzonym czasem."
+      },
+      {
+        "title": "Pewny punkt",
+        "image": "images/placeholder.svg",
+        "lead": "Nie każdy musi być w centrum uwagi.",
+        "text": "Wystarczy być osobą, na której zawsze można polegać. To właśnie na takich ludziach budują się najtrwalsze przyjaźnie."
+      }
+    ]
+  },
+  {
+    "category": "KARIERA",
+    "color": "#6f9ed0",
+    "items": [
+      {
+        "title": "Pierwsze linie kodu",
+        "image": "images/placeholder.svg",
+        "lead": "Każdy program zaczyna się od pierwszej linijki kodu.",
+        "text": "Tak samo zaczęła się ta droga. Z jednej linijki wyrosła kariera pełna doświadczeń, coraz większych wyzwań i nowych możliwości."
+      },
+      {
+        "title": "Ciągły rozwój",
+        "image": "images/placeholder.svg",
+        "lead": "Nigdy nie warto zatrzymywać się na tym, co już się potrafi.",
+        "text": "Kolejne wyzwania, nowe umiejętności i nieustanna chęć rozwoju sprawiają, że z każdym krokiem można stawać się lepszym – nie tylko jako programista, ale także jako człowiek."
+      },
+      {
+        "title": "Odważne decyzje",
+        "image": "images/placeholder.svg",
+        "lead": "Najlepsze decyzje rzadko są najłatwiejsze.",
+        "text": "Zmiana pracy nigdy nie była celem samym w sobie. Była sposobem, by sięgać po większe wyzwania, rozwijać umiejętności i wspinać się coraz wyżej."
+      },
+      {
+        "title": "10 lat doświadczenia",
+        "image": "images/placeholder.svg",
+        "lead": "Dziesięć lat to tysiące godzin nauki, pracy i rozwiązywania problemów.",
+        "text": "To nie tylko liczba w CV. To dekada konsekwencji, cierpliwości i doświadczenia zdobywanego każdego dnia."
+      },
+      {
+        "title": "Lider, nie tylko programista",
+        "image": "images/placeholder.svg",
+        "lead": "Najlepsi programiści piszą dobry kod. Liderzy pomagają rozwijać się także innym.",
+        "text": "Z czasem odpowiedzialność objęła nie tylko projekty, ale również ludzi i decyzje. To właśnie wtedy doświadczenie zaczęło przekładać się na prawdziwe przywództwo."
+      }
+    ]
+  },
+  {
+    "category": "ROZWÓJ",
+    "color": "#89a84f",
+    "items": [
+      {
+        "title": "Żelazna konsekwencja",
+        "image": "images/placeholder.svg",
+        "lead": "Najtrudniej jest wytrwać wtedy, gdy zapał już minie.",
+        "text": "Dzięki konsekwencji osiągnięty został cel, który dla wielu kończy się na dobrych chęciach. Keto było tylko jednym z dowodów na to, że prawdziwa siła tkwi w doprowadzaniu postanowień do końca."
+      },
+      {
+        "title": "Inwestycja w siebie",
+        "image": "images/placeholder.svg",
+        "lead": "Dobre zmiany zaczynają się od siebie.",
+        "text": "Lepsze ubrania, regularne wizyty u barbera i większa dbałość o własny wizerunek pokazały, że warto poświęcać uwagę także sobie. Bo inwestycja w siebie procentuje każdego dnia."
+      },
+      {
+        "title": "Forma w budowie",
+        "image": "images/placeholder.svg",
+        "lead": "Najtrudniejszy trening to ten, na który trzeba pójść mimo braku chęci.",
+        "text": "Regularność i cierpliwość z czasem zamieniają wysiłek w efekty. Dobra forma to proces, a nie jednorazowy cel."
+      },
+      {
+        "title": "Poza strefą komfortu",
+        "image": "images/placeholder.svg",
+        "lead": "Największy rozwój zaczyna się tam, gdzie kończy się wygoda.",
+        "text": "Próbowanie nowych rzeczy, nawet jeśli na początku wydają się trudne lub zupełnie obce, otwiera drogę do umiejętności, które jeszcze kilka lat wcześniej wydawały się poza zasięgiem."
+      },
+      {
+        "title": "Otwarta głowa",
+        "image": "images/placeholder.svg",
+        "lead": "Największe ograniczenia istnieją tylko wtedy, gdy przestajemy się uczyć.",
+        "text": "Nowe wyzwania nigdy nie były powodem, by się wycofać. Gdy czegoś brakowało, wystarczyło szukać odpowiedzi, próbować i uczyć się, aż rozwiązanie stawało się własną umiejętnością."
+      }
+    ]
+  },
+  {
+    "category": "PRZYGODY",
+    "color": "#d6a52b",
+    "items": [
+      {
+        "title": "Nowe kierunki",
+        "image": "images/placeholder.svg",
+        "lead": "Nie chodzi o liczbę odwiedzonych miejsc.",
+        "text": "Chodzi o wszystkie chwile, które dzięki nim udało się przeżyć. To właśnie one sprawiają, że z każdej podróży przywozi się coś więcej niż tylko zdjęcia."
+      },
+      {
+        "title": "Pod sceną",
+        "image": "images/placeholder.svg",
+        "lead": "Niektórych emocji nie da się odtworzyć.",
+        "text": "Dopiero pod sceną muzyka brzmi naprawdę. Energia tłumu, pierwsze dźwięki i chwile, które zostają w pamięci jeszcze długo po wybrzmieniu ostatniego utworu."
+      },
+      {
+        "title": "Festiwalowy klimat",
+        "image": "images/placeholder.svg",
+        "lead": "Nie wszystko da się zamknąć w słowie „festiwal”.",
+        "text": "SLOT to miejsce, do którego wraca się dla atmosfery, ludzi i chwil, których nie da się odnaleźć nigdzie indziej."
+      },
+      {
+        "title": "Kurtyna w górę",
+        "image": "images/placeholder.svg",
+        "lead": "Nie wszystko zachwyca od pierwszego razu.",
+        "text": "Z musicalami też tak było. Z czasem stały się jednym z tych wyjść, na które zawsze czeka się z niecierpliwością."
+      },
+      {
+        "title": "Kolekcjoner wspomnień",
+        "image": "images/placeholder.svg",
+        "lead": "Po latach nie pamięta się każdego miejsca.",
+        "text": "Pamięta się za to emocje, ludzi i historie, które wydarzyły się po drodze."
+      }
+    ]
+  },
+  {
+    "category": "DOM",
+    "color": "#c97a2e",
+    "items": [
+      {
+        "title": "Szczęśliwy traf",
+        "image": "images/placeholder.svg",
+        "lead": "Czasem wystarczy jeden zbieg okoliczności.",
+        "text": "Działka, która od razu wydawała się idealna, dzięki niepozornej znajomości znalazła się w zasięgu ręki. To właśnie od niej zaczęła się droga do wymarzonego domu."
+      },
+      {
+        "title": "Plan stał się domem",
+        "image": "images/placeholder.svg",
+        "lead": "Między projektem a domem kryją się tysiące decyzji.",
+        "text": "Każda z nich przybliżała moment, w którym marzenie przestało być planem i stało się rzeczywistością."
+      },
+      {
+        "title": "Budowane z sercem",
+        "image": "images/placeholder.svg",
+        "lead": "Największą wartość mają rzeczy tworzone z sercem.",
+        "text": "Ten dom jest efektem czasu, zaangażowania i niezliczonych decyzji. To właśnie one sprawiły, że stał się czymś znacznie więcej niż tylko miejscem do życia."
+      },
+      {
+        "title": "Własnymi rękami",
+        "image": "images/placeholder.svg",
+        "lead": "Największą satysfakcję daje to, co zrobi się samemu.",
+        "text": "Każda własnoręcznie wykonana praca sprawiła, że ten dom stał się nie tylko miejscem do życia, ale także źródłem prawdziwej dumy."
+      },
+      {
+        "title": "Pierwsza noc",
+        "image": "images/placeholder.svg",
+        "lead": "Każda wielka historia ma swój początek.",
+        "text": "Ta zaczęła się pierwszej nocy we własnym domu. Chwila, która zwieńczyła długą drogę i stała się początkiem zupełnie nowego rozdziału."
+      }
+    ]
+  },
+  {
+    "category": "PASJE",
+    "color": "#9b6dc4",
+    "items": [
+      {
+        "title": "Kilka ruchów naprzód",
+        "image": "images/placeholder.svg",
+        "lead": "Wygrywa nie ten, kto rusza pierwszy.",
+        "text": "Wygrywa ten, kto potrafi przewidzieć kilka tur naprzód. Każda plansza to nowe wyzwanie, a każda rozgrywka jest okazją do sprawdzenia kolejnej strategii."
+      },
+      {
+        "title": "Bohater gotowy",
+        "image": "images/placeholder.svg",
+        "lead": "Niektóre światy opuszcza się z żalem.",
+        "text": "Bo najlepsze gry zostawiają po sobie coś więcej niż ukończoną fabułę – wspomnienia z przygód, do których zawsze chce się wracać."
+      },
+      {
+        "title": "Iskra ciekawości",
+        "image": "images/placeholder.svg",
+        "lead": "Każda wielka umiejętność zaczyna się od jednego pytania.",
+        "text": "Ciekawość szybko zamienia się w działanie. Montaż gniazdek, projekt systemu kamer i kolejne techniczne wyzwania pokazują, że chęć zrozumienia prowadzi do prawdziwych umiejętności."
+      },
+      {
+        "title": "Kuglarz na scenie jak lew na arenie",
+        "image": "images/placeholder.svg",
+        "lead": "Za każdym dobrym trikiem kryją się dziesiątki nieudanych prób.",
+        "text": "Szczudła, żonglerka czy diabolo to nie tylko efektowne umiejętności, ale przede wszystkim satysfakcja z chwili, w której kolejny trik wreszcie się udaje."
+      },
+      {
+        "title": "Mistrz ogniska",
+        "image": "images/placeholder.svg",
+        "lead": "Najlepsze piosenki nie potrzebują wielkiej sceny.",
+        "text": "Gitara, dobre towarzystwo i kilka prostych akordów często wystarczą, by stworzyć atmosferę, którą pamięta się jeszcze długo po zgaszeniu ogniska."
+      }
+    ]
+  }
+]

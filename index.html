@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KUBA 3.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- EKRAN STARTOWY -->
+  <section class="screen screen-boot is-active" id="bootScreen">
+    <div class="boot-content">
+      <div class="boot-process" id="bootProcess">
+        <div class="boot-label">INITIALIZING</div>
+        <div class="boot-progress">
+          <div class="boot-fill" id="bootFill"></div>
+        </div>
+        <div class="boot-status" id="bootStatus"></div>
+      </div>
+
+      <div class="release-card" id="releaseCard">
+        <h1 class="release-title">KUBA 3.0</h1>
+        <div class="release-subtitle">Production Release</div>
+        <div class="release-meta">
+          Version 3.0.0<br>
+          Build #19960716
+        </div>
+        <button class="primary-button" id="continueButton">Continue</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- EKRAN PRZEJŚCIOWY -->
+  <section class="screen screen-intro" id="introScreen">
+    <div class="intro-content">
+      <div class="intro-kicker">PERSONAL ACHIEVEMENT ARCHIVE</div>
+      <div class="intro-copy" id="introCopy"></div>
+      <button class="primary-button intro-button" id="openArchiveButton">Odkryj kolekcję</button>
+    </div>
+  </section>
+
+  <!-- ARCHIWUM -->
+  <section class="archive-screen" id="archiveScreen">
+    <button class="info-button" id="infoButton" aria-label="Pokaż instrukcję">i</button>
+
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <div class="kicker">PERSONAL ACHIEVEMENT ARCHIVE</div>
+          <h1>KUBA 3.0</h1>
+        </div>
+        <div class="counter">
+          <div class="kicker">DISCOVERED</div>
+          <strong id="globalCount">0 / 30</strong>
+        </div>
+      </header>
+
+      <section id="categories"></section>
+    </main>
+
+    <div class="modal-backdrop hidden" id="helpModal" aria-hidden="true">
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Zamknij">×</button>
+        <div class="modal-title" id="modalTitle">STATUS ARCHIWUM</div>
+        <p><span>[INFO]</span> Kliknij odznakę, aby odkryć ilustrację i nazwę.</p>
+        <p><span>[INFO]</span> Kliknij ponownie, aby obrócić odznakę i poznać jej historię.</p>
+        <p><span>[INFO]</span> Odkryte odznaki pozostają odblokowane.</p>
+      </section>
+    </div>
+  </section>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
